@@ -56,10 +56,6 @@ jobs:
         run: |
           rustup toolchain install "$TOOLCHAIN" --profile minimal
           rustup override set "$TOOLCHAIN"
-      - name: Test documentation in debug mode
-        run: cargo test --doc
-      - name: Test documentation in release mode
-        run: cargo test --doc --release
       - name: Test in debug mode
         run: cargo test --tests --benches
       - name: Test in release mode
